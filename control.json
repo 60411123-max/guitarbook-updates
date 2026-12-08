@@ -1,6 +1,6 @@
 {
-  "app_enabled": true,
-  "status_message": "GuitarBook se encuentra en mantenimiento temporal. Volveremos pronto.",
+  "app_enabled": false,
+  "status_message": "GuitarBook se encuentra cerrada temporalmente. Gracias por usar la app.",
   "latest_version": "1.0.1",
   "force_update": true,
   "update_url": "https://github.com/60411123-max/guitarbook-updates/releases/download/v1.0.1/GuitarBook-v1.0.1.apk",
