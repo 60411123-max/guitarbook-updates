@@ -1,8 +1,9 @@
 {
   "app_enabled": true,
-  "status_message": "GuitarBook está en mantenimiento temporal. Volvemos pronto.",
-  "latest_version": "1.0.0",
-  "force_update": false,
-  "release_notes": "• Versión inicial de GuitarBook",
-  "update_url": "https://github.com"
+  "status_message": "GuitarBook se encuentra en mantenimiento temporal. Volveremos pronto.",
+  "latest_version": "1.0.1",
+  "force_update": true,
+  "update_url": "https://github.com/60411123-max/guitarbook-updates/releases/download/v1.0.1/GuitarBook-v1.0.1.apk",
+  "release_notes": "• Cabecera deslizable con diagramas de acordes fijos al leer.\n• Playlists en pantalla completa.\n• Auto-scroll inteligente que se oculta solo y recuerda tu velocidad por canción.",
+  "songs_version": 1
 }
